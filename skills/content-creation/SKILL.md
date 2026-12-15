@@ -1,11 +1,11 @@
 ---
 name: content-creation
-description: Collection organizer and routing guide for all 135 specialist content-creation skills covering YouTube, Instagram Reels, political explainers, documentary filmmaking, scriptwriting, voice generation, thumbnail design, visual storytelling, 2.5D/3D animation, video editing, SEO, and social media strategy. Select only the specific specialist skills relevant to the task.
+description: Collection organizer and routing guide for all 136 specialist content-creation skills covering YouTube, Instagram Reels, political explainers, documentary filmmaking, scriptwriting, voice generation, thumbnail design, visual storytelling, 2.5D/3D animation, video editing, SEO, recommendation intelligence, and social media strategy. Select only the specific specialist skills relevant to the task.
 ---
 
 # Content Creation Skills Collection (`content-creation`)
 
-This collection preserves all **135** specialist content-creation skills under `individual-skills/` in their original form, together with seamless integration into the **`human-psychology`** skill (`skills/human-psychology/`) and optional creative plugins (`canva`, `invideo`, `scriptivox`, `tavily`, `blender-skills`).
+This collection preserves all **136** specialist content-creation skills under `individual-skills/` in their original form, together with seamless integration into the **`human-psychology`** skill (`skills/human-psychology/`) and optional creative plugins (`canva`, `invideo`, `scriptivox`, `tavily`, `blender-skills`).
 
 ---
 
@@ -21,7 +21,7 @@ This collection preserves all **135** specialist content-creation skills under `
 
 ### 1. Political Explainers & Documentary Filmmaking
 - **Studio Orchestrator:** `lokkhoj-studio` (central LOKKHOJ routing across approved visual themes & Piper/VoxCPM2 voice profiles)
-- **Research & Analytics Intelligence:** `lokkhoj-intelligence`, `content-research-and-sourcing`, `data-and-original-research`
+- **Research & Analytics Intelligence:** `lokkhoj-intelligence`, `lokkhoj-social-media-intelligence-growth` (platform algorithms, SEO, publishing packages, analytics & experimentation), `content-research-and-sourcing`, `data-and-original-research`
 - **Vertical & Documentary Production:** `political-explainer-video`, `canva-documentary`, `storytelling-and-narrative`, `educational-content-and-how-to`
 - **Ethics & Cognitive Clarity Partner:** Combine with `human-psychology` (`skills/human-psychology/`) for non-partisan curiosity hooks, base-rate/denominator visuals, and misinformation defense.
 

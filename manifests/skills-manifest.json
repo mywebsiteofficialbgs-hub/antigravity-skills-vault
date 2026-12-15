@@ -1,13 +1,13 @@
 {
   "summary": {
     "audit_total_detected_instances": 474,
-    "total_manifest_records_including_new_skill": 475,
+    "total_manifest_records_including_new_skill": 476,
     "standalone_backed_up_skills": {
-      "content_creation": 135,
+      "content_creation": 136,
       "coding": 33,
       "human_psychology": 1,
       "other_security_redteam": 85,
-      "total_standalone_backed_up": 254
+      "total_standalone_backed_up": 255
     },
     "deduplicated_copies": {
       "claude_skills": 86,
@@ -20,7 +20,7 @@
     },
     "builtin_system_skills_excluded": 16,
     "categories_breakdown_all_entries": {
-      "Content Creation": 185,
+      "Content Creation": 186,
       "Coding and Programming": 103,
       "Other / Unclassified": 186,
       "Human Psychology and Behaviour": 1
@@ -31,7 +31,7 @@
       "backed_up_via_plugin": 22,
       "builtin_excluded": 16,
       "deduplicated": 87,
-      "created_and_backed_up": 1
+      "created_and_backed_up": 2
     }
   },
   "skills": [
@@ -12113,6 +12113,35 @@
       "backup_path": "skills/human-psychology",
       "duplicate_of": "",
       "exclusion_or_note": "Synthesized from 5 provided psychology books (2 partial) and 9 academic papers."
+    },
+    {
+      "id": "vault_created:lokkhoj-social-media-intelligence-growth",
+      "name": "lokkhoj-social-media-intelligence-growth",
+      "dir_name": "lokkhoj-social-media-intelligence-growth",
+      "source_root": "~/.gemini/config/skills",
+      "source_path_rel": "lokkhoj-social-media-intelligence-growth",
+      "description": "Research-driven social media intelligence, recommendation-system literacy, SEO, publishing, analytics, and audience-growth engine for Instagram Reels, YouTube Shorts, and YouTube long-form documentaries.",
+      "sha256_skill_md": "e349d61e6c06b3bba04704193b775e56d963fd1a2cdc8d55c6fe4574b42ec941",
+      "file_count": 51,
+      "total_bytes": 75790,
+      "has_scripts": false,
+      "has_references": true,
+      "license_declared": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "lock_source": "local_created",
+      "lock_url": "",
+      "plugin_name": "",
+      "plugin_version": "1.0.0",
+      "category": "Content Creation",
+      "secondary_categories": [
+        "Human Psychology and Behaviour"
+      ],
+      "backup_status": "created_and_backed_up",
+      "backup_path": "skills/content-creation/individual-skills/lokkhoj-social-media-intelligence-growth",
+      "duplicate_of": "",
+      "exclusion_or_note": "Created for LOKKHOJ Social Media Intelligence & Growth Engine; portable MIT skill"
     }
   ]
 }

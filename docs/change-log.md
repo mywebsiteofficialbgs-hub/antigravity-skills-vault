@@ -4,6 +4,18 @@ All notable updates to `antigravity-skills-vault` are recorded here.
 
 ---
 
+## [1.2.0] — LOKKHOJ Social Media Intelligence & Growth Engine (2026-12-16)
+
+### Added
+- **New Portable Skill (`skills/content-creation/individual-skills/lokkhoj-social-media-intelligence-growth/`):** Standalone, research-driven social media intelligence system for Instagram Reels, YouTube Shorts, and YouTube long-form documentaries.
+  - **9 Reference Modules (`references/`):** Instagram algorithms (incl. Nov 2026 India Recommendations Update), YouTube algorithms, RecSys engineering, Google/Web vs. Social SEO, Instagram SEO, YouTube SEO, Short-Video Research, LOKKHOJ Strategy, and Platform Updates log.
+  - **Research & Code Libraries (`research/`, `repositories/`):** Registers & synthesis notes for 10 RecSys papers (`RP1–RP10`), 11 verified legal books (`B1–B11`), 10 GitHub RecSys frameworks/datasets, and 6 benchmark datasets.
+  - **8 Playbooks & 13 Templates (`playbooks/`, `templates/`):** End-to-end 9-step workflow, platform publishing packages, pre-publish video audit, and separated CSV performance/experiment ledgers.
+  - **5 Evaluations (`evaluations/`) & Integration Guides (`integrations/`):** Audited against real LOKKHOJ content (`LOKKHOJ_FIRST_10_REELS`, `LOKKHOJ_DELIMITATION_SHORT_2026`, `LOKKHOJ_EP01_SAMRAT_CHAUDHARY`) plus Research Accuracy and Standalone Portability checks.
+- **Updated `skills/content-creation/SKILL.md` & `manifests/`:** Registered `lokkhoj-social-media-intelligence-growth` (136 content-creation skills; 255 standalone backed-up skills).
+
+---
+
 ## [1.1.0] — Human Psychology Skill Upgrade for LOKKHOJ (2026-12-16)
 
 ### Changed & Added
