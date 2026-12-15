@@ -1,0 +1,11 @@
+{
+  "name": "engineering-team",
+  "displayName": "Antigravity Engineering Team",
+  "version": "1.0.0",
+  "description": "Coordinated team of 12 specialist AI agents for end-to-end software engineering, architecture, review, and verification.",
+  "suggestedPrompts": [
+    "Plan a full-stack feature architecture with the Principal Architect",
+    "Run an end-to-end security and code review on the latest diff",
+    "Investigate and isolate a regression with the Debugging Specialist"
+  ]
+}

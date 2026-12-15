@@ -1,0 +1,12 @@
+﻿{
+    "version":  "5.3.3",
+    "name":  "ponytail",
+    "description":  "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read.",
+    "suggestedPrompts":  [
+                             "Review this code with ponytail",
+                             "Audit this codebase for bloat",
+                             "Show ponytail shortcuts and debt"
+                         ],
+    "logo":  "assets/logo.png",
+    "displayName":  "Ponytail"
+}

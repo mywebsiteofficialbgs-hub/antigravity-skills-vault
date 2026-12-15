@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "notes": "External tools, runtimes, workspaces, API credentials, and marketplace plugins required by specific skills. None of these secrets or external workspaces are bundled inside the vault.",
+  "system_prerequisites": [
+    {
+      "name": "git",
+      "required_by": ["antigravity-skills-vault installers", "git-management"],
+      "purpose": "Clone, pull, version-control, and restore the private vault repository."
+    },
+    {
+      "name": "python",
+      "version_recommended": ">=3.10",
+      "required_by": [
+        "lokkhoj-intelligence",
+        "political-explainer-video",
+        "youtube-viral-clipper",
+        "motion-director"
+      ],
+      "purpose": "Runs TTS, script/analytics pipelines, and asset scripts. Virtual environments (.venv) are excluded from GitHub backup; recreate locally per skill."
+    },
+    {
+      "name": "node",
+      "required_by": ["blender-threejs-export", "modern-web-guidance-plugin", "mcp-servers"],
+      "purpose": "Runs Three.js viewers, web tooling, and MCP servers where used."
+    },
+    {
+      "name": "ffmpeg",
+      "required_by": ["political-explainer-video", "youtube-viral-clipper", "motion-director"],
+      "purpose": "Video composition, captions rendering, audio mastering, and MP4 export."
+    },
+    {
+      "name": "blender",
+      "required_by": ["blender-* standalone skills (16)", "blender-skills plugin"],
+      "purpose": "3D rendering, turntable animations, HDRI showcases, and GLB export via Blender MCP."
+    }
+  ],
+  "skill_specific_python_and_workspace_dependencies": [
+    {
+      "skill": "lokkhoj-intelligence",
+      "backup_path": "skills/content-creation/individual-skills/lokkhoj-intelligence",
+      "excluded_venv": ".venv (4,072 files, ~49 MB excluded via .gitignore and builder, plus 3 __pycache__ files)",
+      "python_note": "Create a fresh local venv inside the restored folder and reinstall packages from upstream requirements if using Python scripts.",
+      "external_references": []
+    },
+    {
+      "skill": "lokkhoj-studio",
+      "backup_path": "skills/content-creation/individual-skills/lokkhoj-studio",
+      "external_references": [
+        "LOKKHOJ-CREATIVE-STUDIO project workspace (voice profiles Piper Pratham, VoxCPM2 deep baritone voice_04_harsh; references to lokkhoj-intelligence media-article-presentation-rule.md)"
+      ],
+      "requires_manual_setup": true
+    },
+    {
+      "skill": "political-explainer-video",
+      "backup_path": "skills/content-creation/individual-skills/political-explainer-video",
+      "external_tools": ["Piper TTS", "FFmpeg", "Wikimedia asset fetching"],
+      "external_references": ["Political-Explainer-Studio workspace"],
+      "requires_manual_setup": true
+    },
+    {
+      "skill": "youtube-viral-clipper",
+      "backup_path": "skills/content-creation/individual-skills/youtube-viral-clipper",
+      "external_tools": ["Local LLM runtime", "Clipsmith", "yt-dlp / FFmpeg", "Speech transcription"],
+      "external_references": ["Clipsmith local installation directory (machine-specific paths noted in original SKILL.md)"],
+      "requires_manual_setup": true
+    },
+    {
+      "skill": "canva-documentary",
+      "backup_path": "skills/content-creation/individual-skills/canva-documentary",
+      "external_tools": ["Canva MCP server (canva_canva)"],
+      "requires_manual_auth": true
+    },
+    {
+      "skill": "motion-director",
+      "backup_path": "skills/content-creation/individual-skills/motion-director",
+      "external_tools": ["FFmpeg / Chromium or browser renderer depending on template moves"],
+      "asset_note": "1,155 files preserved verbatim (~116 MB; largest asset gallery.jpg 4.36 MB; licensed MIT with CC0/OFL/Apache bundled fonts & textures)."
+    },
+    {
+      "skill": "reverse-engineer-anything",
+      "backup_path": "skills/coding/individual-skills/reverse-engineer-anything",
+      "external_tools": ["REA / decompiler / disassembler toolchains depending on target binary"]
+    },
+    {
+      "skill": "other/individual-skills (85 security/bug-bounty/red-team skills)",
+      "backup_path": "skills/other/individual-skills",
+      "external_tools": ["subfinder, httpx, dnsx, katana, waybackurls, gau, ffuf, foundry (web3-audit), ysoserial/phpggc (when authorized bug-bounty hunting)"],
+      "requires_manual_setup": true
+    }
+  ],
+  "marketplace_plugins_requiring_reinstall_and_or_auth": [
+    {
+      "plugin": "canva",
+      "marketplace_id": "antigravity-plugins-partners/plugin/canva",
+      "version": "1.2.0-agy.6746c964",
+      "requires_auth": true,
+      "auth_note": "Sign in to Canva account in Antigravity Plugins Manager."
+    },
+    {
+      "plugin": "invideo",
+      "marketplace_id": "antigravity-plugins-partners/plugin/invideo",
+      "version": "0.1.5-agy.e79acd56",
+      "requires_auth": true
+    },
+    {
+      "plugin": "scriptivox",
+      "marketplace_id": "antigravity-plugins-partners/plugin/scriptivox",
+      "version": "1.2.2",
+      "requires_auth": true
+    },
+    {
+      "plugin": "tavily",
+      "marketplace_id": "antigravity-plugins-partners/plugin/tavily",
+      "version": "2.4.2-agy.263ff8c8",
+      "requires_auth": true
+    },
+    {
+      "plugin": "zapier",
+      "marketplace_id": "antigravity-plugins-partners/plugin/zapier",
+      "version": "1.2.0-agy.8889deaf",
+      "requires_auth": true
+    },
+    {
+      "plugin": "firebase",
+      "marketplace_id": "antigravity-plugins-official/plugin/firebase",
+      "version": "1.0.3-agy.d2375b50",
+      "requires_auth": true,
+      "auth_note": "Requires Firebase/Google auth (FIREBASE_TOKEN / gcloud / login)."
+    },
+    {
+      "plugin": "flutter",
+      "marketplace_id": "antigravity-plugins-official/plugin/flutter",
+      "version": "1.0.7",
+      "requires_auth": false,
+      "external_tools": ["Flutter / Dart SDK"]
+    },
+    {
+      "plugin": "android-cli-plugin",
+      "marketplace_id": "antigravity-plugins-official/plugin/android-cli-plugin",
+      "version": "1.0.16625370",
+      "requires_auth": false,
+      "external_tools": ["Android CLI / SDK"]
+    },
+    {
+      "plugin": "chrome-devtools-plugin",
+      "marketplace_id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+      "version": "1.14.0",
+      "requires_auth": false,
+      "external_tools": ["Google Chrome"]
+    },
+    {
+      "plugin": "google-antigravity-sdk",
+      "marketplace_id": "antigravity-plugins-official/plugin/google-antigravity-sdk",
+      "version": "0.0.9",
+      "requires_auth": false
+    },
+    {
+      "plugin": "google-developer-knowledge",
+      "marketplace_id": "antigravity-plugins-official/plugin/google-developer-knowledge",
+      "version": "1.0.5",
+      "requires_auth": true
+    },
+    {
+      "plugin": "google_maps_platform",
+      "marketplace_id": "antigravity-plugins-official/plugin/google_maps_platform",
+      "version": "1.0.0",
+      "requires_auth": false
+    },
+    {
+      "plugin": "modern-web-guidance-plugin",
+      "marketplace_id": "antigravity-plugins-official/plugin/modern-web-guidance-plugin",
+      "version": "1.0.4",
+      "requires_auth": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "blender-skills",
+  "version": "1.0.0",
+  "description": "Blender 3D automation and cinematic camera skills (crane-shot, dolly-rotate, slow-zoom, turntable, toolkit, lighting, and materials) for 3D documentary production and motion graphics.",
+  "skills": [
+    "blender-toolkit",
+    "crane-shot",
+    "dolly-rotate",
+    "dynamic-full-loop",
+    "image-to-3d",
+    "multi-image-to-3d",
+    "perfect-loop",
+    "polyhaven-hdri-showcase",
+    "polyhaven-material-swap",
+    "polyhaven-scene-builder",
+    "polyhaven-studio-setup",
+    "polyhaven-texture-apply",
+    "product-polish",
+    "slow-zoom",
+    "threejs-export",
+    "turntable"
+  ]
+}

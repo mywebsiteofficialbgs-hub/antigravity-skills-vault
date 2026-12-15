@@ -1,0 +1,35 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+node_modules/
+
+# Secrets & local configs (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*token*.json
+sidecar.json
+extension-enablement.json
+
+# Backup/temp artifacts
+*.rea.backup
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Copyrighted source books / unredistributable third-party binaries
+*.pdf
+*.epub
+*.mobi
