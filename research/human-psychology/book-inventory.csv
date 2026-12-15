@@ -1,0 +1,24 @@
+id,category,title,author,filename,pdf_pages,text_type,ocr_pages,completeness,included_in_skill
+B1,Authentic Full Book,"Thinking, Fast and Slow",Daniel Kahneman,"2950_Daniel Kahneman - Thinking, Fast and Slow (2013).pdf",468,Selectable + 1 OCR,1,Complete (incl. Notes/Index),Yes
+B2,Authentic Full Book,"Made to Stick: Why Some Ideas Survive and Others Die",Chip Heath; Dan Heath,"MADE TO SICK.pdf",225,Selectable + 1 OCR,1,Complete (incl. Notes/Index),Yes
+B3,Authentic Full Book,"Influence: The Psychology of Persuasion",Robert B. Cialdini,"The Psychology of Persuasion.pdf",279,Selectable + 1 OCR,1,Complete (incl. Notes/Index),Yes
+B5,Authentic Partial Excerpt,"The Storytelling Animal (Ch. 2 Excerpt)",Jonathan Gottschall,"THE STORY TELLING ANIMAL.pdf",14,Selectable,0,Partial (14 pp. Ch. 2 only),Yes (partial caveat)
+B6,Authentic Full Book,"The Influential Mind",Tali Sharot,"_OceanofPDF.com_The_Influential_Mind__What_the_Brain_Revea_-_Tali_Sharot.pdf",246,Selectable,0,Complete,Yes
+B7,Authentic Full Book,"The Power of Moments",Chip Heath; Dan Heath,"The+Power+of+Moments+-+Chip+Heath.pdf",239,Selectable + 6 OCR,6,Complete,Yes
+B8,Authentic Full Book,"On Writing Well (25th Anniv. Ed.)",William Zinsser,"on-writing-well.pdf",322,Selectable + 2 OCR,2,Complete,Yes
+B9,Authentic Full Book,"The Science of Storytelling",Will Storr,"The-Science-of-Storytelling-Why-Stories-Make-Us-Human-and-How-to-Tell-Them-Better-Will-S.pdf",225,Selectable + 4 OCR,4,Complete,Yes
+B10,Authentic Full Book,"The Sense of Style",Steven Pinker,"The Sense of Style The Thinking Persons Guide to Writing in the 21st Century by Steven Pinker.pdf",224,Selectable + 2 OCR,2,Complete,Yes
+B11,Authentic Full Book,"The Anatomy of Story",John Truby,"the_anatomy_of_story.pdf",504,Mixed Selectable + OCR,64,Complete,Yes
+B12,Authentic Full Book,"The Visual Story (2nd ed.)",Bruce Block,"visyal story - bruce block.pdf",310,Mixed Selectable + Diagrams + OCR,1,Complete,Yes
+B13,Authentic Substantially Complete,"Story",Robert McKee,"Robert McKee - Story (pdf)_text.pdf",427,Selectable OCR scan,0,Substantially Complete (omits pp. ix-xi and 421-456),Yes
+B14,Authentic Full Book,"The Social Animal (1972/73 ed.)",Elliot Aronson,"2015.138992.The-Social-Animal_text.pdf",350,Selectable + Cartoons,0,Complete (minor odd/even scan swaps audited),Yes
+B15a,Secondary Bookey Guide,"Contagious (Bookey Guide)",Jonah Berger (orig.) / Bookey,"Contagious PDF.pdf",71,Mixed Selectable + OCR,9,Secondary Truncated (Ch. 3 & 6),Yes (flagged secondary)
+B15b,Secondary Bookey Guide,"The Catalyst (Bookey Guide)",Jonah Berger (orig.) / Bookey,"The Catalyst by Jonah Berger PDF.pdf",104,Mixed Selectable + OCR,13,Secondary Truncated (Ch. 3/6/9),Yes (flagged secondary)
+B15c,Secondary Bookey Guide,"In the Blink of an Eye (Bookey Guide)",Walter Murch (orig.) / Bookey,"In the Blink of an Eye PDF.pdf",151,Mixed Selectable + OCR,21,Secondary Truncated (Ch. 3/9/12),Yes (flagged secondary)
+B15d,Secondary Bookey Guide,"Mistakes Were Made, but Not by Me (Bookey Guide)",Carol Tavris; Elliot Aronson (orig.) / Bookey,"Mistakes Were Made, but Not by Me PDF.pdf",103,Mixed Selectable + OCR,13,Secondary Truncated (Ch. 3 & 6),Yes (flagged secondary)
+B15e,Secondary Bookey Guide,"The Art of Explanation (Bookey Guide)",Lee LeFever (orig.) / Bookey,"The Art of Explanation - Making Your Ideas, Products and Services Easier to Understand PDF.pdf",203,Mixed Selectable + OCR,25,Secondary Truncated (6 chapters),Yes (flagged secondary)
+B15f,Secondary Bookey Guide,"The Story Grid (Bookey Guide)",Shawn Coyne (orig.) / Bookey,"The Story Grid PDF.pdf",117,Mixed Selectable + OCR,13,Secondary Truncated (Ch. 3/6/9; title bug),Yes (flagged secondary)
+B15g,Secondary Bookey Guide,"The Storytelling Animal (Bookey Guide)",Jonathan Gottschall (orig.) / Bookey,"The Storytelling Animal PDF.pdf",106,Mixed Selectable + OCR,13,Secondary Truncated (Ch. 3/6/9),Yes (flagged secondary)
+C1,Scholarly Critique,"Review of Jonathan Haidt's The Righteous Mind",Hugh LaFollette; Michael L. Woodruff,"media_1797371715399_9b0c262d.pdf",14,Selectable,0,Complete 14-pp. article,Yes
+C2,Scholarly Review,"Book Review: The Influential Mind",Pooja Pandey; Rajneesh Gupta,"media_1797371715532_dc78f8f1.pdf",2,Selectable,0,Complete 2-pp. article,Yes
+EXCLUDED,Excluded Partial Book,"The Righteous Mind (Partial)",Jonathan Haidt,"Haidt-Righteous-Mind-2013.pdf",8,Excluded,0,Excluded per user instruction,No

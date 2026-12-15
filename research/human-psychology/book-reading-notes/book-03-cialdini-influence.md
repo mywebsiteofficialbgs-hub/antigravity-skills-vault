@@ -1,6 +1,6 @@
 # Book Reading Notes — *Influence: Science and Practice* / *The Psychology of Persuasion* (Robert B. Cialdini)
 
-- **Author:** Robert B. Cialdini, Ph.D. (supplied PDF: `Influence_Cialdini.pdf`, 220 PDF pages extracted)
+- **Author:** Robert B. Cialdini, Ph.D. (baseline extract `Influence_Cialdini.pdf`, 220 PDF pp.; verified complete edition in `S:\psychology book\The Psychology of Persuasion.pdf`, **279 PDF pp.** including endnotes, bibliography & index)
 - **Pagination Note:** Both exact `PDF_PAGE` numbers (`PDF_PAGE 7–220`) and printed page numbers (`Intro vi–viii`, `Ch. 1–7 & Epilogue pp. 2–210`) were verified directly and are cited below. Endnotes/references were not printed past `PDF_PAGE 220` in the supplied PDF.
 - **Coverage Status:** **Full text studied** — Introduction, Chapters 1–7, and Epilogue.
 - **Crucial Ethical Framing:** Cialdini explicitly distinguishes legitimate information-conserving shortcuts ("cooperating partners") from counterfeit/fraudulent manipulation (the final Epilogue, `PDF_PAGE 219–220` / pp. 209–210). For `human-psychology` and LOKKHOJ educational content, **these principles are extracted both as transparency-preserving communication science and as defensive literacy for recognizing manipulation—never as dark-pattern persuasion tactics.**

@@ -1,77 +1,54 @@
 ---
 name: human-psychology
-description: Human Psychology Skill for educational, documentary, and civic communication. Teaches research-backed human attention, information-gap curiosity, narrative storytelling, cognitive-load and multimedia learning design, clear jargon-free communication, and ethical non-partisan audience engagement grounded in behavioral psychology books and nine peer-reviewed studies.
+description: Psychology, documentary storytelling, Sentence-Level Engagement Engine, and ethical audience communication system for LOKKHOJ | Explore India's Political Landscape. Use when drafting, auditing, or upgrading video scripts, hooks, explanations of complex laws/policies, visual pacing, or misinformation-resistant civic explainers.
 ---
 
-# Human Psychology Skill
+# Human Psychology Skill (`human-psychology`)
 
-> **Display Name:** Human Psychology Skill
-> **Role:** Apply empirical cognitive science, communication psychology, and educational design to scriptwriting, documentary structuring, visual explainers, policy simplification, and ethical audience engagement.
-
----
-
-## Core Operating Covenant (Non-Negotiable Red Lines)
-
-1. **Knowledge & Clarity First — Zero Manipulation:** Use psychology to make **truthful, research-verified explanations** effortless to follow and remember—never to smuggle unverified claims or obscure weak evidence.
-2. **Strict Non-Partisan Neutrality:** NEVER exploit emotional vulnerabilities, tribal in-group/out-group framing ("us vs. them"), fear/disgust cascades, or manufactured urgency to push or oppose any political party, leader, religion, or ideology.
-3. **Earn Trust Voluntarily:** Invite viewers to think critically, verify primary evidence (*testable credentials*), and subscribe or share out of genuine curiosity and civic value.
-4. **Scientific Honesty About Limits:** Apply only effects with robust empirical backing. Do **not** rely on failed/contested replication claims (e.g., complex social/ideomotor priming, ego-depletion glucose hacks, blurry disfluency fonts) or overclaim beyond reviewed study populations.
+Evidence-based psychology, narrative craft, and **Sentence-Level Engagement Engine** built from **12 authentic full/substantially-complete books** (plus 1 partial excerpt, 7 flagged secondary guides, and 2 scholarly reviews) and **15 peer-reviewed academic papers**. Designed specifically for **LOKKHOJ | Explore India's Political Landscape** (secularism, social equality, economic development) and general educational documentary writing.
 
 ---
 
-## Six Teaching Domains & Workflow Rules
-
-When drafting or auditing any explainer script, documentary outline, thumbnail/hook concept, visual storyboard, or narration pass, inspect the relevant reference module and apply this sequence:
-
-### A. Human Attention (`references/attention-and-curiosity.md`)
-- **Unbury the Lead (`Commander's Intent`):** Open within 10–15 seconds on the single core civic/educational stake or question (`Made to Stick` Ch. 1). Never bury viewers in dates, ministry names, or procedural preambles.
-- **Break Guessing Machines (`Postdictable Surprise`):** Hook attention by overturning a specific misconception (`"uncommon sense"`) that makes immediate logical sense once revealed—never hollow clickbait (`Made to Stick` Ch. 2).
-- **Respect the Attention Budget:** Avoid simultaneous dense on-screen reading text and critical visual reveals (**inattentional blindness**, `Thinking, Fast and Slow` Ch. 1–2; Brame 2016). One focal message per beat.
-
-### B. Human Curiosity (`references/attention-and-curiosity.md`)
-- **Engineer Optimal Information Gaps:** Following **Loewenstein (1994)**, curiosity peaks when partial context exposes a concrete missing piece—not total ignorance (*abyss*) and not overconfident apathy (*"I already know this"*).
-- **Bridge the Abyss First (`Roone Arledge` Rule):** When viewers lack background context (state politics, technical macro-finance), invest 20–30 seconds establishing human/local stakes before posing the puzzle.
-- **Close Every Gap With Genuine Answers:** Leverage **Gruber, Gelman, & Ranganath (2014)**—high-curiosity anticipation boosts hippocampal encoding of both target answers and nearby educational details—then deliver rigorous, verifiable closure.
-
-### C. Storytelling & Narrative Transportation (`references/storytelling-and-transportation.md`)
-- **Start With Real Tension ("Trouble"):** Stories hold attention when an agent faces a verifiable obstacle or institutional dilemma (`The Storytelling Animal` pp. 21–44)—avoid bland chronological recitations.
-- **Simulate Processes, Not Generic Outcomes:** Walk step-by-step through *how* a law, audit, or citizen actually navigates a bottleneck (`Made to Stick` Ch. 6 process simulation; Denning *Springboard Stories*).
-- **Match Plot to Objective:** Use **Challenge** (systemic perseverance), **Creativity** (novel policy/civic fix), or **Connection** (shared civic interdependence) plots—*spotted* from documented facts, never fabricated.
-- **Guard Narrative Transportation Ethically (Green & Brock, 2000):** Vivid imagery deepens immersion and reduces counterarguing; therefore reserve immersion strictly for helping viewers inhabit **verified human consequences** of proven facts.
-- **Protect the Peak-End Balance:** Audiences remember narratives disproportionately by their emotional **peak** and **ending** while neglecting duration (`Thinking, Fast and Slow` Ch. 35–36). Ensure endings summarize the proportional truth of the whole analysis.
-
-### D. Memory, Cognitive Load & Multimedia Learning (`references/memory-and-multimedia-load.md`)
-- **Dual-Channel Economy (`Mayer 2001/2017`; `Brame 2016`; `Mutlu-Bayraktar 2019`):**
-  - Pair **spoken narration + matching graphics** (*Multimedia* *d*=1.67; *Modality* *d*=0.72), tightly synced in time (*Temporal Contiguity* *d*=1.30) with short labels attached directly to visual elements (*Spatial Contiguity* *d*=0.79).
-  - **Cut Redundant Verbatim Text** (*Redundancy* *d*=0.87): never force viewers to read long on-screen sentences duplicating voiceover; keep captions crisp or reserve overlays for key terms/numbers.
-  - **Cut Seductive Details** (*Coherence* *d*=0.70): strip amusing trivia, ornamental transitions, and decorative stock clutter that steal working memory.
-- **Simplify Complex Laws & Policies:** Apply **Pre-training** (*d*=0.46) for 2–3 essential terms, **Segmenting** (*d*=0.70) into concise thematic chapters with brief recaps, **Signaling** (*d*=0.46) with clean visual arrows/highlights, and build from familiar everyday **schemas** up to statutory detail (`Made to Stick` Ch. 1, 3).
-- **Velcro Hooks Without Empathy Suppression:** Ground abstract statistics in sensory, human-scale artifacts (1 household ledger, ₹100 coin stack), but **sequence** human stories and data cleanly because heavy statistical framing suppresses affective empathy on the same beat (`Mother Teresa / Rokia` effect).
-
-### E. Clear Communication, Numeracy & Trust (`references/communication-and-trust.md`)
-- **Conversational Ease Without Dumbness:** Plain language and conversational pronouns (*Personalization* *d*=0.79; *Voice* *d*=0.74) build comprehension and credibility; needless jargon triggers **cognitive strain** and *lowers* perceived competence (`Thinking, Fast and Slow` Ch. 5).
-- **Debiasing Numeracy on Screen:**
-  - Anchor on **Outside-View Reference Classes** before single anecdotes or extreme disputed numbers (`Thinking, Fast and Slow` Ch. 11, 23).
-  - Use **`X out of 100` icon grids** to neutralize denominator neglect and conjunction errors (Ch. 15, 30).
-  - Show **Dual Equivalent Frames** (`saved` + `lost`; `90%` + `10%`) and **Joint Side-by-Side Benchmarks** so viewers judge scale coherently (Ch. 33–34).
-  - Prompt *"What evidence isn't in this frame?"* to interrupt **WYSIATI** (Ch. 7).
-- **Internal & Testable Credibility:** Show primary verifiable artifacts (Gazette notices, RTI tables, CAG page refs) viewers can inspect themselves, translate macro crores to **Human Scale** (`Made to Stick` Ch. 4), and rely on cautious multi-causal evidence ("foxes") over confident pundit certainty ("hedgehogs").
-
-### F. Ethical Engagement & Misinformation Resistance (`references/misinformation-resistance-and-ethics.md`)
-- **Protect Against Engagement-Over-Truth Traps:** **Vosoughi et al. (2018)** demonstrated false news diffuses faster via novelty and surprise/disgust, while **Pennycook & Rand (2021)** showed ~51% of misinformation sharing stems from **social-media inattention** rather than malice. Build brief reflective pauses and evidence cues into explainers so viewers stay deliberate.
-- **Debunk Without Amplifying Illusory Truth:** State the **verified fact** cleanly upfront; avoid repeating false headlines gratuitously.
-- **Ethical Conversion Principles (`Cialdini` Boundary):** Offer genuinely valuable no-strings education (ethical *Reciprocity*), invite self-testing and constructive discussion (ethical *Consistency*), display transparent peer/civic verification (*Social Proof*), separate presenter charm from data merit (*Liking*), cite domain-relevant impartial primary sources (*Authority*), and never manufacture fake deadlines or *"banned secret they hid from you"* hysteria (*Scarcity*).
+## When to Invoke This Skill
+- Writing or upgrading a **LOKKHOJ** script (Bills & Acts, Political Accountability, Constitutional Explainers, Public Issues, or Leader Documentaries).
+- Auditing an existing draft sentence by sentence for clarity, curiosity, human connection, cognitive load, and spoken rhythm.
+- Translating complex statutes, budgets, or institutional data into natural, memorable Hindi/English documentary narration.
+- Designing visual pacing, pauses, and primary-source callouts without sensationalism or misleading imagery.
 
 ---
 
-## Reference Index (Load On Demand)
+## Core Operating Workflow (5-Stage Script Improvement System)
 
-| Task Focus | Reference File |
-|---|---|
-| Designing hooks, thumbnails, intros, curiosity loops | [references/attention-and-curiosity.md](references/attention-and-curiosity.md) |
-| Structuring narrative arcs, characters, emotional pacing, endings | [references/storytelling-and-transportation.md](references/storytelling-and-transportation.md) |
-| Visual/audio pacing, subtitles, infographics, legal/policy simplification | [references/memory-and-multimedia-load.md](references/memory-and-multimedia-load.md) |
-| Script clarity, stats framing, sourcing, credibility checks, replication warnings | [references/communication-and-trust.md](references/communication-and-trust.md) |
-| Fact-checking, debunking, comment prompts, non-partisan red lines | [references/misinformation-resistance-and-ethics.md](references/misinformation-resistance-and-ethics.md) |
+Whenever given a script or topic, execute the full workflow defined in [sentence-level-writing.md](references/sentence-level-writing.md):
 
-> Full source documentation, page-level reading notes, limitations, and incomplete-book disclosures reside in the companion `research/human-psychology/` directory.
+1. **Stage 1 — Understand:** Identify subject, LOKKHOJ mode, audience knowledge level, central question, **Controlling Idea** (`Value/Mechanism + Cause`), and verified primary sources.
+2. **Stage 2 — Diagnose:** Audit every sentence against the **14 Sentence Purposes** and **12 Review Criteria** (`Purpose, Clarity, Curiosity, Relevance, Human Connection, Information Value, Emotional Value, Flow, Accuracy, Originality, Narration, Efficiency`).
+3. **Stage 3 — Improve:** Rewrite weak openings, filler, jargon, stacked negations, and nested Hindi SOV clauses while preserving factual precision and epistemic labels.
+4. **Stage 4 — Explain:** Document *Original -> Improved -> Why -> Supporting Principle -> Visual/Audio Cue* for key edits.
+5. **Stage 5 — Narration & Editing Guidance:** Add voice-delivery, pause, primary-document visual, and editing-rhythm cues—never recommending visuals that make unproven allegations look proven.
+
+---
+
+## Reference Modules (Load Only What the Task Needs)
+
+| Module | Use When You Need | File |
+|---|---|---|
+| 1. Attention & Curiosity | Hooks, Loewenstein information gaps, Lowercase `n` curve, LC4MP pacing | [attention-and-curiosity.md](references/attention-and-curiosity.md) |
+| 2. Science of Storytelling | Narrative transportation, E-ELM, Sleeper Effect guardrails, process simulation | [science-of-storytelling.md](references/science-of-storytelling.md) |
+| 3. Narrative Structure | Controlling Idea, 7/22-step spine, 4-Corner Opposition, scene turns | [narrative-structure-and-documentary-writing.md](references/narrative-structure-and-documentary-writing.md) |
+| 4. Emotion & Empathy | Emotional flow, Go vs. No-Go, Leventhal action rule, *Rokia* sequencing | [emotion-and-empathy.md](references/emotion-and-empathy.md) |
+| 5. Memory & Learning | Mayer multimedia/redundancy/coherence rules, Curse of Knowledge, schemas | [memory-and-learning.md](references/memory-and-learning.md) |
+| 6. Social & Behavioral Psych | System 1/2, base rates, Cialdini ethics, Aronson conformity & prejudice | [social-and-behavioral-psychology.md](references/social-and-behavioral-psychology.md) |
+| 7. Persuasion & Trust | ELM central route, Common Ground, 2-sided refutation, testable credentials | [persuasive-communication-and-trust.md](references/persuasive-communication-and-trust.md) |
+| 8. Sentence-Level Engine | **14 Purposes, 12 Criteria, 5-Stage Workflow**, Zinsser/Pinker + Hindi SOV rules | [sentence-level-writing.md](references/sentence-level-writing.md) |
+| 9. Visual & Editing Rhythm | Bruce Block 7 components, Contrast/Affinity, Murch Rule of Six, mobile UI | [visual-storytelling-and-editing-rhythm.md](references/visual-storytelling-and-editing-rhythm.md) |
+| 10. Retention & Loyalty | Hidi & Renninger 4-phase interest, peak moments, STEPPS/REDUCE sharing | [audience-engagement-and-retention.md](references/audience-engagement-and-retention.md) |
+| 11. Misinformation & Ethics | Prebunking, illusory-truth avoidance, **Fact/Claim/Allegation/Analysis** labels | [misinformation-resistance-and-ethics.md](references/misinformation-resistance-and-ethics.md) |
+| 12. LOKKHOJ Scriptwriting | 5 specialized Indian political documentary templates + values gate | [lokkhoj-scriptwriting.md](references/lokkhoj-scriptwriting.md) |
+
+---
+
+## Non-Negotiable Ethical & Factual Covenant
+- **Zero Political Manipulation:** Never manufacture outrage, fear, hatred, or false urgency; never exploit caste, religion, region, or community identity; never pressure viewers toward or against any party, leader, religion, or ideology.
+- **Strict Epistemic Labeling:** Distinguish **Verified Facts**, **Official Claims**, **Allegations/Criticisms**, and **Analysis** at the sentence level.
+- **Traceability:** All principles trace to [research/human-psychology/research-reading-list.md](../../research/human-psychology/research-reading-list.md) and [source-register.csv](../../research/human-psychology/source-register.csv).

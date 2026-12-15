@@ -1,42 +1,23 @@
-# Module A & B — Human Attention and Curiosity
+# Module 1 — Attention and Curiosity
 
-**Primary Sources:** Loewenstein (1994), Gruber, Gelman & Ranganath (2014), Kahneman (*Thinking, Fast and Slow* Intro, Ch. 1–2, 6, 13), Heath & Heath (*Made to Stick* Intro, Ch. 1–2, Epilogue), Vosoughi, Roy & Aral (2018), Brame (2016).
-
----
-
-## 1. Why People Pay Attention (and Ignore Routine Messages)
-
-1. **Predictive "Guessing Machines" Filter Out Common Sense:**
-   - Human schemas anticipate familiar patterns automatically (`Made to Stick` Ch. 2; Kahneman Ch. 6). When an opening sounds like routine commentary or procedural boilerplate (*"Today we examine parliamentary procedure..."*), associative prediction succeeds effortlessly and System 2 disengages.
-   - **Action:** Break the viewer's expectation along the *core insight* (`"uncommon sense"`), triggering the involuntary **surprise orientation** (Ekman's *surprise brow*) that halts scrolling and asks *"Why did that happen?"*
-2. **Postdictable Surprise Rule:**
-   - Effective surprise must be **postdictable**—logically sensible and illuminating in hindsight (`Made to Stick` Ch. 2), never a random shock clip or unrelated joke that fails **Coherence** (`Mayer` *d*=0.70).
-3. **Unbury the Lead (`Commander's Intent`):**
-   - Put the central real-world consequence or analytical question in the **first 10–15 seconds** (`Made to Stick` Ch. 1). Never test audience patience with background history before earning their curiosity.
-4. **Budget Limited Attention Strictly:**
-   - Working memory has a tight capacity bottleneck (Kahneman Ch. 1–2; Chabris & Simons *Invisible Gorilla*). High analytical strain blinds viewers to concurrent visual reveals, and cluttered frames trigger drop-off.
+> **Core Sources:** Loewenstein (1994), Gruber, Gelman & Ranganath (2014), Hidi & Renninger (2006), Lang (2000/2006 LC4MP), Kahneman (2011), Heath & Heath (*Made to Stick*, 2007), Sharot (2017), Storr (2019).
 
 ---
 
-## 2. How Curiosity Works — Information-Gap Theory & Neuroscience
+## 1. Why People Pay Attention (or Tune Out)
+- **Change Detection & Orienting Responses (Storr; Lang LC4MP):** Human perception ignores static equilibrium and fires on unexpected change, novelty, and structural shifts (visual cuts, contrast, movement). However, **Lang's LC4MP** proves orienting responses (ORs) consume finite cognitive resources—rapid ORs *during* dense policy explanations cause encoding collapse.
+- **Narrow Attention Spotlight (Kahneman; Storr):** Conscious processing handles ~40 of ~11M incoming bits; overloaded frames cause **inattentional blindness**. Hold **one primary focal point** per beat.
+- **Meaning Maps Beat Raw Contrast (Storr; Henderson & Hayes):** Viewers fixate on story-laden relevance and human faces registering change rather than decorative motion.
 
-### A. Loewenstein's (1994) Information-Gap Theory
-- Curiosity is an **aversive motivational state**—a mild cognitive itch triggered when we detect a specific, localized gap between **what we currently know** and **what we want/expect to know**.
-- **Two Failure Modes to Avoid:**
-  1. **The Abyss (Zero Context -> Apathetic Tuning Out):** If viewers know nothing about an institution (e.g., *Fifteenth Finance Commission horizontal devolution*), simply naming a technical term produces overwhelm rather than curiosity (`Made to Stick` Ch. 2; Loewenstein 1994 U-shaped / partial-knowledge threshold).
-  2. **Overconfidence (Zero Perceived Gap -> *"I Already Know This"*):** Viewers assume they understand topics they barely grasp (university parking overconfidence study, `Made to Stick` Ch. 2). Without shattering false certainty first, explanations bounce off.
-- **How to Trigger Optimal Gaps:**
-  - **The Context-First Bridge (`Roone Arledge` Rule):** Spend 20–30 seconds establishing the tangible human/civic stakes so viewers care *before* posing the core mechanism question.
-  - **Prediction Prompts:** Ask viewers to commit mentally to an intuitive guess (*"If ₹100 goes to X, how much do you think reaches the clinic?"*) or reveal two contradictory verified facts (*Lowry & Johnson*: disagreement doubled voluntary engagement: 45% vs. 18%).
-  - **Tighten the Gap Sequentially ("Flirting, Not Lecturing"):** Raise the central mystery upfront, then solve sub-questions step-by-step (*"First clue... which ruled out X... leaving one puzzle..."*) so cumulative partial knowledge sharpens curiosity toward the payoff.
+## 2. Information Gaps & Curiosity Engineering
+- **Loewenstein's Information-Gap Theory (1994):** Curiosity is the cognitive discomfort of recognizing a specific gap between what you know and what you want to know.
+- **The Lowercase `n` / Inverted-U Curve (Kidd & Hayden; Storr; *Made to Stick*):**
+  - *Zero knowledge ("Abyss"):* Viewers feel lost and disengage. **Fix (Roone Arledge rule):** Give 20–30 seconds of concrete human/local context first so the missing piece becomes visible.
+  - *Overconfident certainty ("I already know how this works"):* Viewers tune out. **Fix:** Surface two verified contradicting facts (*"₹X crore sanctioned vs. 0 doctors posted—why?"*) or invite a quick mental prediction.
+- **Four Practical Curiosity Triggers (Storr):** (1) Posing a sharp, answerable question; (2) An unfinished causal sequence; (3) Violated expectation (**postdictable** surprise, not cheap clickbait); (4) Hidden institutional knowledge or motive.
 
-### B. Gruber, Gelman & Ranganath (2014) — Dopaminergic Memory Enhancement
-- **Verified fMRI + Behavioral Findings:** States of **high intrinsic curiosity** recruit midbrain dopaminergic regions (SN/VTA) and nucleus accumbens, up-regulating functional connectivity with the **hippocampus**.
-- Learners remember high-curiosity answers significantly better at both immediate and **24-hour** tests—AND remember **incidental educational material** (unrelated items shown during the anticipation window!) better when VTA-hippocampus coupling is high.
-- **Practical Rule:** Place core visual labels, institutional names, or baseline numbers cleanly on screen **inside the 3–10 second anticipation bridge** right after posing a sharp curiosity question—never waste that peak encoding window on fluff.
-
----
-
-## 3. Ethical Curiosity Guardrails
-- **Close Every Open Loop:** Never pose a provocative question in the title/hook and deliver an evasive, unrelated, or purely speculative answer at the end (prevents clickbait disillusionment and conspiracy drift).
-- **Avoid False-Novelty Outrage:** Vosoughi et al. (2018) show extreme novelty paired with fear/disgust fuels viral *misinformation*. Earn novelty through **overlooked verified data** (CAG findings, statutory loopholes, primary historical records), not fabricated alarm.
+## 3. From Situational Hook to Sustained Interest
+- **Dopaminergic Memory Bonus (Gruber et al., 2014):** High-curiosity anticipation activates midbrain dopaminergic circuits and the hippocampus, boosting retention not only for the answer itself but also for **incidental context** shown while waiting—keep clean primary sources visible during the buildup!
+- **Four-Phase Interest Development (Hidi & Renninger, 2006):** Triggered situational interest fades quickly unless converted into *maintained* situational interest through meaningful questions, concrete relevance, and stored knowledge—never rely on one opening hook to carry a 12-minute video.
+- **Ostrich Effect Warning (Sharot Ch. 5):** When odds/news look purely threatening and unchangeable, people avoid information. Frame civic problems with **explanatory agency** (*"Here is how the mechanism works and what can be checked"*) rather than helpless doom.
+- **Mandatory Closure Rule:** Every curiosity gap opened in a script **must** be answered honestly with verifiable evidence before the video ends.

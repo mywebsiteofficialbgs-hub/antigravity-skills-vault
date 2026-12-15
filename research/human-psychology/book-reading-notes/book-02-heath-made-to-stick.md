@@ -1,6 +1,6 @@
 # Book Reading Notes — *Made to Stick: Why Some Ideas Survive and Others Die* (Chip Heath & Dan Heath)
 
-- **Authors:** Chip Heath and Dan Heath (2007; supplied PDF: `Made_To_Stick_Why_Some_Ideas_Survive_And_Others_Die.pdf`, 181 PDF pages extracted)
+- **Authors:** Chip Heath and Dan Heath (2007; baseline extract `Made_To_Stick_Why_Some_Ideas_Survive_And_Others_Die.pdf`, 181 PDF pp.; verified complete edition in `S:\psychology book\MADE TO SICK.pdf`, **225 PDF pp.** including notes & index)
 - **Pagination Note:** Both exact `PDF_PAGE` numbers (`PDF_PAGE 5–181`) and printed book page numbers (`pp. 3–257`, covering Intro, Ch. 1–6, Epilogue, and Easy Reference Guide) were directly verified and are cited below.
 - **Coverage Status:** **Full accessible text studied** (Introduction through Easy Reference Guide; notes/bibliography pages beyond p. 257 are absent from the supplied PDF).
 - **Copyright Compliance:** Analytical synthesis and short cited phrases/framework concepts only; zero long verbatim passages.

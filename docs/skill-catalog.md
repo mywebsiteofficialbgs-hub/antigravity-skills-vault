@@ -10,7 +10,7 @@ For the complete machine-readable inventory with exact SHA-256 hashes, file coun
 ## Collection Breakdown
 
 1. **Human Psychology Skill (`skills/human-psychology/`):**
-   - `human-psychology` — Research-backed skill teaching human attention, curiosity gaps, narrative storytelling, cognitive load & multimedia design, clear communication, and non-partisan ethical engagement. Supported by 5 modular reference files and 14 source analyses in `research/human-psychology/`.
+   - `human-psychology` — Research-backed documentary psychology, **Sentence-Level Engagement Engine** (14 purposes, 12 criteria, 5-stage workflow), and **LOKKHOJ | Explore India's Political Landscape** scriptwriting system. Supported by **12 modular reference files** and an audited research archive covering **12 authentic books, 1 partial excerpt, 7 flagged secondary guides, 2 scholarly reviews, and 15 peer-reviewed academic papers** in `research/human-psychology/`.
 2. **Content Creation Collection (`skills/content-creation/`):**
    - `content-creation` collection organizer `SKILL.md`
    - **135** specialist individual skills:

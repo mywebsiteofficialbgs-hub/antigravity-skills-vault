@@ -1,6 +1,6 @@
 # Book Reading Notes — *Thinking, Fast and Slow* (Daniel Kahneman)
 
-- **Author:** Daniel Kahneman (2011; supplied PDF: `ThinkingFastandSlow_Kahneman.pdf`, 388 PDF pages extracted)
+- **Author:** Daniel Kahneman (2011; baseline extract `ThinkingFastandSlow_Kahneman.pdf`, 388 PDF pp.; verified complete edition in `S:\psychology book\2950_Daniel Kahneman - Thinking, Fast and Slow.pdf`, **468 PDF pp.** including endnotes & index)
 - **Pagination Note:** The supplied PDF extract contains `PDF_PAGE` markers (`PDF_PAGE 8–388`) without preserved printed page headers in extracted text. All references cite chapter/section and exact `PDF_PAGE` spans.
 - **Coverage Status:** **Full book studied** — Introduction, Part I (Ch. 1–9), Part II (Ch. 10–18), Part III (Ch. 19–24), Part IV (Ch. 25–34), Part V (Ch. 35–38), Conclusions, and Appendices A & B.
 - **Copyright Compliance:** Original analytical synthesis and short factual citations only; no reproduction of extended copyrighted text.
