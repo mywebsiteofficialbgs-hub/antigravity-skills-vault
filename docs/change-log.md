@@ -4,6 +4,14 @@ All notable updates to `antigravity-skills-vault` are recorded here.
 
 ---
 
+## [1.3.0] — Open-Access Book Research Integration (`lokkhoj-social-media-intelligence-growth`) (2026-12-16)
+
+### Updated
+- Downloaded and verified full legal open-access textbooks locally outside Git (`S:\social_media_research_books\`): *Social Media Mining* (382 pp.), *Mathematics for Machine Learning* (417 pp.), and *An Introduction to Statistical Learning* (441 pp.).
+- Enriched `lokkhoj-social-media-intelligence-growth` (`research/books-register.md`, `research/research-notes/open-books-synthesis.md`, `CHANGELOG.md` v1.3.0) with chapter-level technical notes (Centrality/PageRank, Information Cascades, Influence vs. Homophily vs. Confounding, Cold-Start Content Similarity, SVD, and Resampling/CV).
+
+---
+
 ## [1.2.0] — LOKKHOJ Social Media Intelligence & Growth Engine (2026-12-16)
 
 ### Added
