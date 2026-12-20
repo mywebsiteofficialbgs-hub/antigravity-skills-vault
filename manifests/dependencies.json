@@ -4,7 +4,10 @@
   "system_prerequisites": [
     {
       "name": "git",
-      "required_by": ["antigravity-skills-vault installers", "git-management"],
+      "required_by": [
+        "antigravity-skills-vault installers",
+        "git-management"
+      ],
       "purpose": "Clone, pull, version-control, and restore the private vault repository."
     },
     {
@@ -20,17 +23,28 @@
     },
     {
       "name": "node",
-      "required_by": ["blender-threejs-export", "modern-web-guidance-plugin", "mcp-servers"],
+      "required_by": [
+        "blender-threejs-export",
+        "modern-web-guidance-plugin",
+        "mcp-servers"
+      ],
       "purpose": "Runs Three.js viewers, web tooling, and MCP servers where used."
     },
     {
       "name": "ffmpeg",
-      "required_by": ["political-explainer-video", "youtube-viral-clipper", "motion-director"],
+      "required_by": [
+        "political-explainer-video",
+        "youtube-viral-clipper",
+        "motion-director"
+      ],
       "purpose": "Video composition, captions rendering, audio mastering, and MP4 export."
     },
     {
       "name": "blender",
-      "required_by": ["blender-* standalone skills (16)", "blender-skills plugin"],
+      "required_by": [
+        "blender-* standalone skills (16)",
+        "blender-skills plugin"
+      ],
       "purpose": "3D rendering, turntable animations, HDRI showcases, and GLB export via Blender MCP."
     }
   ],
@@ -53,39 +67,76 @@
     {
       "skill": "political-explainer-video",
       "backup_path": "skills/content-creation/individual-skills/political-explainer-video",
-      "external_tools": ["Piper TTS", "FFmpeg", "Wikimedia asset fetching"],
-      "external_references": ["Political-Explainer-Studio workspace"],
+      "external_tools": [
+        "Piper TTS",
+        "FFmpeg",
+        "Wikimedia asset fetching"
+      ],
+      "external_references": [
+        "Political-Explainer-Studio workspace"
+      ],
       "requires_manual_setup": true
     },
     {
       "skill": "youtube-viral-clipper",
       "backup_path": "skills/content-creation/individual-skills/youtube-viral-clipper",
-      "external_tools": ["Local LLM runtime", "Clipsmith", "yt-dlp / FFmpeg", "Speech transcription"],
-      "external_references": ["Clipsmith local installation directory (machine-specific paths noted in original SKILL.md)"],
+      "external_tools": [
+        "Local LLM runtime",
+        "Clipsmith",
+        "yt-dlp / FFmpeg",
+        "Speech transcription"
+      ],
+      "external_references": [
+        "Clipsmith local installation directory (machine-specific paths noted in original SKILL.md)"
+      ],
       "requires_manual_setup": true
     },
     {
       "skill": "canva-documentary",
       "backup_path": "skills/content-creation/individual-skills/canva-documentary",
-      "external_tools": ["Canva MCP server (canva_canva)"],
+      "external_tools": [
+        "Canva MCP server (canva_canva)"
+      ],
       "requires_manual_auth": true
     },
     {
       "skill": "motion-director",
       "backup_path": "skills/content-creation/individual-skills/motion-director",
-      "external_tools": ["FFmpeg / Chromium or browser renderer depending on template moves"],
+      "external_tools": [
+        "FFmpeg / Chromium or browser renderer depending on template moves"
+      ],
       "asset_note": "1,155 files preserved verbatim (~116 MB; largest asset gallery.jpg 4.36 MB; licensed MIT with CC0/OFL/Apache bundled fonts & textures)."
     },
     {
       "skill": "reverse-engineer-anything",
       "backup_path": "skills/coding/individual-skills/reverse-engineer-anything",
-      "external_tools": ["REA / decompiler / disassembler toolchains depending on target binary"]
+      "external_tools": [
+        "REA / decompiler / disassembler toolchains depending on target binary"
+      ]
     },
     {
       "skill": "other/individual-skills (85 security/bug-bounty/red-team skills)",
       "backup_path": "skills/other/individual-skills",
-      "external_tools": ["subfinder, httpx, dnsx, katana, waybackurls, gau, ffuf, foundry (web3-audit), ysoserial/phpggc (when authorized bug-bounty hunting)"],
+      "external_tools": [
+        "subfinder, httpx, dnsx, katana, waybackurls, gau, ffuf, foundry (web3-audit), ysoserial/phpggc (when authorized bug-bounty hunting)"
+      ],
       "requires_manual_setup": true
+    },
+    {
+      "skill": "professional-creative-video-production (+ 7 subskills)",
+      "backup_path": "skills/content-creation/individual-skills/professional-creative-video-production",
+      "external_tools": [
+        "Python 3.10+ (Pillow, NumPy, OpenCV, Shapely, Playwright)",
+        "FFmpeg 9.x (libx264, loudnorm, ebur128, HarfBuzz)",
+        "Blender 5.3.0 (BLENDER_EEVEE headless)",
+        "Optional: VoxCPM2 cloud HF space for LOKKHOJ narration (NO Piper TTS)"
+      ],
+      "external_references": [
+        "LOKKHOJ-CREATIVE-STUDIO/profiles/voice_03_voxcpm2_deep_baritone.json",
+        "LOKKHOJ_AUDIO_ENGINE/pronunciation_dictionary/lokkhoj_dict.json",
+        "DaVinci Resolve not installed locally (EDL/FCPXML handoff ready)"
+      ],
+      "requires_manual_setup": false
     }
   ],
   "marketplace_plugins_requiring_reinstall_and_or_auth": [
@@ -132,21 +183,27 @@
       "marketplace_id": "antigravity-plugins-official/plugin/flutter",
       "version": "1.0.7",
       "requires_auth": false,
-      "external_tools": ["Flutter / Dart SDK"]
+      "external_tools": [
+        "Flutter / Dart SDK"
+      ]
     },
     {
       "plugin": "android-cli-plugin",
       "marketplace_id": "antigravity-plugins-official/plugin/android-cli-plugin",
       "version": "1.0.16625370",
       "requires_auth": false,
-      "external_tools": ["Android CLI / SDK"]
+      "external_tools": [
+        "Android CLI / SDK"
+      ]
     },
     {
       "plugin": "chrome-devtools-plugin",
       "marketplace_id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
       "version": "1.14.0",
       "requires_auth": false,
-      "external_tools": ["Google Chrome"]
+      "external_tools": [
+        "Google Chrome"
+      ]
     },
     {
       "plugin": "google-antigravity-sdk",

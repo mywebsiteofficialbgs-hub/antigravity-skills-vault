@@ -4,6 +4,22 @@ All notable updates to `antigravity-skills-vault` are recorded here.
 
 ---
 
+## [1.4.0] — Professional Creative Video Production Skill Suite (2026-12-20)
+
+### Added
+- **Master Skill (`professional-creative-video-production`):** Synthesizes production craft from all five Etheron Studio PDF guides into a permanent 13-stage creative video pipeline with 16 non-negotiable creative/voice rules (NO Piper TTS, VoxCPM2 `voice_03_voxcpm2_deep_baritone` lock on LOKKHOJ, zero bluish template defaults), 10 production commands, DaVinci Resolve MCP research & EDL/FCPXML alternative handoff, OKLab perceptual hue-switch utilities, project scaffolder, reusable prompt library, and templates.
+- **Seven Specialized Independent Subskills:**
+  - `cinematic-2d-motion-graphics` (`scripts/motion_primitives.py`, transitions & easing guide)
+  - `blender-3d-cinematic-animation` (`scripts/blender_exploded_helper.py`, Blender 5.3.0 `BLENDER_EEVEE` notes)
+  - `ai-cinematic-video` (`scripts/retime_clip.py`, character-lock & retiming guide)
+  - `kinetic-typography-and-posters` (`scripts/poster_engine.py`, editorial typography & safe zones)
+  - `visual-storytelling-and-metaphors` (metaphor matrix, "Not this. That." & Photo Split frameworks)
+  - `cinematic-sound-design` (`scripts/sound_engine.py`, 3-bus SFX mixer, continuous beat & `-14 LUFS` two-pass `loudnorm`)
+  - `professional-video-quality-control` (`scripts/video_qc.py`, frame-delta spike graph, flash detection, `ebur128` loudness, contact sheets & JSON/MD reports)
+- **Updated `skills/content-creation/SKILL.md`, `manifests/`, `README.md`, & `VERSION` (`1.4.0`):** Registered all 8 skills (144 content-creation skills; 263 standalone backed-up skills). Verified with 5 real rendered test videos (Tests A–E) on `S:\VIDEO_STUDIO_TESTS\`.
+
+---
+
 ## [1.3.0] — Open-Access Book Research Integration (`lokkhoj-social-media-intelligence-growth`) (2026-12-16)
 
 ### Updated

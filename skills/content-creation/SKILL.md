@@ -1,11 +1,11 @@
 ---
 name: content-creation
-description: Collection organizer and routing guide for all 136 specialist content-creation skills covering YouTube, Instagram Reels, political explainers, documentary filmmaking, scriptwriting, voice generation, thumbnail design, visual storytelling, 2.5D/3D animation, video editing, SEO, recommendation intelligence, and social media strategy. Select only the specific specialist skills relevant to the task.
+description: Collection organizer and routing guide for all 144 specialist content-creation skills covering YouTube, Instagram Reels, political explainers, documentary filmmaking, scriptwriting, voice generation, thumbnail design, visual storytelling, 2.5D/3D animation, video editing, SEO, recommendation intelligence, and social media strategy. Select only the specific specialist skills relevant to the task.
 ---
 
 # Content Creation Skills Collection (`content-creation`)
 
-This collection preserves all **136** specialist content-creation skills under `individual-skills/` in their original form, together with seamless integration into the **`human-psychology`** skill (`skills/human-psychology/`) and optional creative plugins (`canva`, `invideo`, `scriptivox`, `tavily`, `blender-skills`).
+This collection preserves all **144** specialist content-creation skills under `individual-skills/` in their original form, together with seamless integration into the **`human-psychology`** skill (`skills/human-psychology/`) and optional creative plugins (`canva`, `invideo`, `scriptivox`, `tavily`, `blender-skills`).
 
 ---
 
@@ -52,6 +52,7 @@ This collection preserves all **136** specialist content-creation skills under `
 ### 7. Thumbnails, Visual Design, Motion & Video Editing
 - **Thumbnails & Static Design:** `thumbnail-design`, `canva`, `canva-documentary`, `infographic-and-data-viz`, `quote-cards-and-text-graphics`, `design-and-templates`, `pinterest-pin-design`
 - **Motion Graphics & Video Editing:** `motion-director`, `capcut`, `descript`, `captions-and-clipping`, `opus-clip`
+- **Professional Video Production Suite (Master + 7 Subskills):** `professional-creative-video-production` (master orchestrator, 13-stage pipeline, 16 permanent rules, 10 production commands), `cinematic-2d-motion-graphics`, `blender-3d-cinematic-animation`, `ai-cinematic-video`, `kinetic-typography-and-posters`, `visual-storytelling-and-metaphors`, `cinematic-sound-design`, `professional-video-quality-control`
 
 ### 8. 3D Blender Production (`blender-*`)
 - **Scene & Modeling:** `blender-blender-toolkit`, `blender-image-to-3d`, `blender-multi-image-to-3d`, `blender-product-polish`

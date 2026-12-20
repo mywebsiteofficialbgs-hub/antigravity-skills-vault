@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Video Look Configuration",
+  "type": "object",
+  "required": ["look_id", "genre", "palette", "fonts", "video", "audio"],
+  "properties": {
+    "look_id": { "type": "string", "description": "Short unique identifier for this video's visual language" },
+    "genre": { "type": "string", "enum": ["political_documentary", "historical_documentary", "educational_explainer", "motivational_essay", "news_current_affairs", "product_story", "other"] },
+    "palette": {
+      "type": "object",
+      "required": ["paper", "ink", "accent", "deep"],
+      "properties": {
+        "paper": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "ink": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "accent": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "deep": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "dark_breathing": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+      }
+    },
+    "fonts": {
+      "type": "object",
+      "required": ["display", "body", "mono"],
+      "properties": {
+        "display": { "type": "string" },
+        "body": { "type": "string" },
+        "mono": { "type": "string" },
+        "devanagari": { "type": "string" }
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "masthead": { "type": "string" },
+        "cta_pill": { "type": "string" },
+        "photo_shape": { "type": "string", "enum": ["octagon", "circle", "arch", "rounded_rect", "full_bleed"] },
+        "transitions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "video": {
+      "type": "object",
+      "properties": {
+        "width": { "type": "integer", "default": 1080 },
+        "height": { "type": "integer", "default": 1920 },
+        "fps": { "type": "integer", "default": 60 },
+        "safe_zone": {
+          "type": "object",
+          "properties": { "left": { "type": "integer" }, "right": { "type": "integer" }, "top": { "type": "integer" }, "bottom": { "type": "integer" } }
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "voice_profile": { "type": "string", "description": "e.g. voice_03_voxcpm2_deep_baritone (NEVER Piper TTS)" },
+        "music_mode": { "type": "string", "enum": ["continuous_beat", "ambient_bed", "foley_only"] },
+        "bpm": { "type": "number" },
+        "key": { "type": "string" },
+        "target_lufs": { "type": "number", "default": -14.0 },
+        "true_peak_dbtp": { "type": "number", "default": -1.0 },
+        "voice_clearance_db": { "type": "number", "default": 12.0 }
+      }
+    }
+  }
+}

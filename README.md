@@ -1,9 +1,9 @@
 # Antigravity Skills Vault (`antigravity-skills-vault`)
 
-Private, portable, version-controlled backup and restoration vault for my complete Antigravity AI skill library, including the research-backed **`human-psychology`** skill, **`content-creation`** collection (135 skills), **`coding`** collection (33 skills), **`other`** security/red-team collection (85 skills), and non-marketplace local plugins.
+Private, portable, version-controlled backup and restoration vault for my complete Antigravity AI skill library, including the research-backed **`human-psychology`** skill, **`content-creation`** collection (144 skills), **`coding`** collection (33 skills), **`other`** security/red-team collection (85 skills), and non-marketplace local plugins.
 
 - **Visibility:** Private GitHub repository (`mywebsiteofficialbgs-hub/antigravity-skills-vault`)
-- **Version:** `1.0.0` (see `VERSION` and `docs/change-log.md`)
+- **Version:** `1.4.0` (see `VERSION` and `docs/change-log.md`)
 
 ---
 
@@ -12,7 +12,7 @@ Private, portable, version-controlled backup and restoration vault for my comple
 | Collection / Group | Count | Path in Vault |
 |---|---:|---|
 | **Human Psychology Skill** (`human-psychology`) | 1 | `skills/human-psychology/` |
-| **Content Creation** (`content-creation` organizer + 135 individual skills) | 1 + 135 | `skills/content-creation/` |
+| **Content Creation** (`content-creation` organizer + 144 individual skills) | 1 + 144 | `skills/content-creation/` |
 | **Coding & Programming** (`coding` organizer + 33 individual skills) | 1 + 33 | `skills/coding/` |
 | **Security, Bug Bounty & Red-Team** (individual skills preserved safely) | 85 | `skills/other/individual-skills/` |
 | **Local Non-Marketplace Plugins** (`blender-skills`, `engineering-team`, `ponytail`) | 3 (22 bundled skills) | `plugins/` |
