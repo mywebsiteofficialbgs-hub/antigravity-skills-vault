@@ -155,9 +155,14 @@ def build_newspaper_front_page(
     d.text(((width - mw) / 2, 64), date_line, font=f_meta, fill=(92, 84, 72))
     d.line([(pad, 98), (width - pad, 98)], fill=ink_rgb, width=2)
 
-    f_mast = load_font("georgiab.ttf", 72)
+    max_mast_w = width - pad * 2
+    mast_size = 72
+    f_mast = load_font("georgiab.ttf", mast_size)
+    while d.textlength(masthead, font=f_mast) > max_mast_w and mast_size > 28:
+        mast_size -= 2
+        f_mast = load_font("georgiab.ttf", mast_size)
     tw = d.textlength(masthead, font=f_mast)
-    d.text(((width - tw) / 2, 118), masthead, font=f_mast, fill=ink_rgb)
+    d.text(((width - tw) / 2, 118 + (72 - mast_size) // 2), masthead, font=f_mast, fill=ink_rgb)
     d.line([(pad, 216), (width - pad, 216)], fill=ink_rgb, width=6)
     d.line([(pad, 226), (width - pad, 226)], fill=ink_rgb, width=2)
 

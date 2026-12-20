@@ -4,6 +4,14 @@ All notable updates to `antigravity-skills-vault` are recorded here.
 
 ---
 
+## [1.4.1] — Fresh-Session Integration Test Bug Fixes (2026-12-21)
+
+### Fixed
+- **`kinetic-typography-and-posters/scripts/poster_engine.py`:** `build_newspaper_front_page()` now auto-fits the masthead font size to `width - pad * 2` so long newspaper titles (e.g., `THE CONSTITUTION LEDGER`) never clip on either margin.
+- **`cinematic-2d-motion-graphics/scripts/motion_primitives.py`:** Added `show_avg: bool = True` and optional `bg_rgb` backing to `draw_verified_bar_chart()` so mixed subtotal/total comparison charts never render a misleading average line or overlap adjacent bar labels.
+
+---
+
 ## [1.4.0] — Professional Creative Video Production Skill Suite (2026-12-20)
 
 ### Added

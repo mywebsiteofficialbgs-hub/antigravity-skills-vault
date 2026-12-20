@@ -3,7 +3,7 @@
 Private, portable, version-controlled backup and restoration vault for my complete Antigravity AI skill library, including the research-backed **`human-psychology`** skill, **`content-creation`** collection (144 skills), **`coding`** collection (33 skills), **`other`** security/red-team collection (85 skills), and non-marketplace local plugins.
 
 - **Visibility:** Private GitHub repository (`mywebsiteofficialbgs-hub/antigravity-skills-vault`)
-- **Version:** `1.4.0` (see `VERSION` and `docs/change-log.md`)
+- **Version:** `1.4.1` (see `VERSION` and `docs/change-log.md`)
 
 ---
 

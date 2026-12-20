@@ -133,6 +133,7 @@ def draw_verified_bar_chart(
     unit: str = "",
     highlight_max: bool = True,
     bg_rgb: tuple[int, int, int] | None = None,
+    show_avg: bool = True,
 ) -> dict[str, float]:
     """Draw animated bar chart computing real sum, average, and peak directly from values."""
     assert len(labels) == len(values) and len(values) > 0
@@ -171,18 +172,19 @@ def draw_verified_bar_chart(
         lw = draw.textlength(lbl, font=f_lbl)
         draw.text(((bx0 + bx1 - lw) / 2, chart_bot + 14), lbl, font=f_lbl, fill=muted_rgb)
 
-    # Average dashed line after bars arrive
-    avg_p = ease_out_cubic(clamp((progress - 0.55) / 0.35))
-    if avg_p > 0:
-        ay = int(chart_bot - (avg_v / max_v) * chart_h)
-        end_x = int(x0 + w * avg_p)
-        for sx in range(x0, end_x, 22):
-            draw.line([(sx, ay), (min(sx + 12, end_x), ay)], fill=accent_rgb, width=3)
-        avg_txt = f"avg {avg_v:,.1f}{unit}"
-        atw = draw.textlength(avg_txt, font=f_val)
-        if bg_rgb is not None:
-            draw.rectangle([x0 - 4, ay - 36, x0 + atw + 8, ay - 4], fill=bg_rgb)
-        draw.text((x0 + 2, ay - 33), avg_txt, font=f_val, fill=accent_rgb)
+    # Average dashed line after bars arrive (skip when plotting mixed totals/subtotals)
+    if show_avg:
+        avg_p = ease_out_cubic(clamp((progress - 0.55) / 0.35))
+        if avg_p > 0:
+            ay = int(chart_bot - (avg_v / max_v) * chart_h)
+            end_x = int(x0 + w * avg_p)
+            for sx in range(x0, end_x, 22):
+                draw.line([(sx, ay), (min(sx + 12, end_x), ay)], fill=accent_rgb, width=3)
+            avg_txt = f"avg {avg_v:,.1f}{unit}"
+            atw = draw.textlength(avg_txt, font=f_val)
+            if bg_rgb is not None:
+                draw.rectangle([x0 - 4, ay - 36, x0 + atw + 8, ay - 4], fill=bg_rgb)
+            draw.text((x0 + 2, ay - 33), avg_txt, font=f_val, fill=accent_rgb)
 
     return {"sum": float(sum(values)), "avg": float(avg_v), "max": float(values[peak_i]), "peak_index": float(peak_i)}
 
